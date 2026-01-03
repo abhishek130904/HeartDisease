@@ -152,8 +152,8 @@ This project is open source and available under the [MIT License](LICENSE) (or s
 
 **Abhishek**
 
-- GitHub: [@yourusername](https://github.com/yourusername)
-- Email: your.email@example.com
+- GitHub: [@yourusername](https://github.com/abhishek130904)
+- Email: rajabhishek4444@gmail.com
 
 ---
 
